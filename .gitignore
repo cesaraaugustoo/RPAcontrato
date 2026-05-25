@@ -1,0 +1,29 @@
+# Credenciais — NUNCA subir ao repositório
+.env
+
+# Downloads e arquivos de dados
+downloads_contratos/
+*.xlsx
+*.xls
+
+# Logs
+*.log
+
+# Screenshots de debug
+debug_*.png
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+env/
+*.egg-info/
+dist/
+build/
+
+# IDEs
+.vscode/
+.idea/
+*.swp
